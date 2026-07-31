@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "http://127.0.0.1:2200";
+  const API_BASE = "http://127.uvicorn main:app --host 0.0.0.0 --port $PORT.0.1:2200";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
